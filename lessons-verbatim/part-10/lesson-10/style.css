@@ -1,0 +1,7 @@
+/* lesson-10/style.css — الطريقة النضيفة: classList */
+/* الملف اتربط في index.html بوسم link في الـ head */
+.highlight {
+    background-color: gold;
+    border: 2px solid orange;
+    padding: 10px;
+}
